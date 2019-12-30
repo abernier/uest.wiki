@@ -1,7 +1,7 @@
 # `await`
 
 ```js
-const to = require('await-to-js)
+const to = require('await-to-js) // see https://www.google.com/amp/s/blog.grossman.io/how-to-write-async-await-without-try-catch-blocks-in-javascript/amp/
 
 app.post('/signup', async (req, res, next) => {
   const {email, password} = req.body
